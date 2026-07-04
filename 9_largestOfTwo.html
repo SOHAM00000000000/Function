@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>largestOfTwo</title>
+</head>
+<body>
+
+<h1>Largest of Two Numbers</h1>
+<p id="output"></p>
+
+<script>
+    function largestTwo(a, b) {
+        if (a > b) {
+            return a;
+        } else {
+            return b;
+        }
+    }
+
+    let result = largestTwo(45, 80);
+
+    document.getElementById("output").innerHTML = "Largest = " + result;
+    console.log("Largest =", result);
+</script>
+
+</body>
+</html>
